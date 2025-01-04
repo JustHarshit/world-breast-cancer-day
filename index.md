@@ -178,17 +178,15 @@ women’s health and the sexual association of breast, many women and men are em
 </div>
 <br>
 <div style="text-align: center;">
-  ### Thanks for reading! to read more such blogs [visit here](https://medium.com/@Harshit_).
+  <h3 style="text-align: center;"> Thanks for reading! to read more such blogs [visit here](https://medium.com/@Harshit_). <h3/>
 </div>
 
 ---
 
 Sources of information( since I am not a doctor/oncologist)
 
-https://www.cancer.net/navigating-cancer-care/cancer-basics/what-cancer
-
-https://www.wci.co.in/
-
-https://www.who.int/news-room/fact-sheets/detail/breast-cancer
+[What is Cancer](https://www.cancer.net/navigating-cancer-care/cancer-basics/what-cancer)  <br>
+[WCI](https://www.wci.co.in/)  <br>
+[WHO Breast Cancer Fact Sheet](https://www.who.int/news-room/fact-sheets/detail/breast-cancer)  <br>
 
 ![Image of Yaktocat](https://octodex.github.com/images/yaktocat.png)
