@@ -178,8 +178,7 @@ women’s health and the sexual association of breast, many women and men are em
 </div>
 <br>
 
-<h3 style="text-align: center;"> Thanks for reading! to read more such blogs <a href="https://medium.com/@Harshit_"> visit here </a> <h3/>
-
+<h3 style="text-align: center;"> Thanks for reading! to read more such blogs <a href="https://medium.com/@Harshit_"> visit here </a> </h3>
 
 ---
 
