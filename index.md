@@ -178,7 +178,7 @@ women’s health and the sexual association of breast, many women and men are em
 </div>
 <br>
 <div style="text-align: center;">
-  <h3 style="text-align: center;"> Thanks for reading! to read more such blogs [visit here](https://medium.com/@Harshit_). <h3/>
+  <h3 style="text-align: center;"> Thanks for reading! to read more such blogs <a href="https://medium.com/@Harshit_"> visit here </a> <h3/>
 </div>
 
 ---
